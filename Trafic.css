@@ -1,0 +1,37 @@
+#Bord {
+  height: 240px;
+  width: 80px;
+  border: black solid 2px;
+  background-color: thistle;
+  flex-wrap: wrap;
+  flex-direction: column;
+  display: flex;
+  text-align: center;
+  justify-content: space-evenly;
+}
+
+.class {
+  height: 50px;
+  width: 50px;
+  border: black solid 10px;
+}
+
+#inner {
+  height: 50px;
+  width: 50px;
+  border: black solid 5px;
+  margin: 10px;
+  border-radius: 50%;
+}
+
+.yellow {
+  background-color: orange;
+}
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}

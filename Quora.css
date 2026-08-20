@@ -1,0 +1,16 @@
+h1 {
+  color: #b9431f;
+  font-size: 50px;
+}
+
+h2 {
+  color: orange;
+  font-size: 35;
+  font-family: cursive;
+}
+
+button {
+  background-color: yellow;
+  color: brown;
+
+}

@@ -1,0 +1,22 @@
+.container {
+  height: 500px;
+  width: 600px;
+  background-color: rgb(9, 228, 228);
+  border: 5px solid black;
+  display: grid;
+  /* grid-template-rows: auto auto auto auto auto;
+  grid-template-columns: auto auto auto auto; */
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  row-gap: 5px;
+  column-gap: 10px;
+
+}
+
+.item {
+  /* height: 50px;
+  width: 100px; */
+  background-color: lightgreen;
+  /* margin: 10px; */
+  border: 2px solid orange;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+</head>
+<body>
+  <form>
+    <h1>Registration Form</h1>
+    <p>What is your name?</p>
+    <input type="text" placeholder="Enter First Name "name="first_name">
+    <label for="first_name"></label>
+    <input type="text" placeholder="Enter a Last Name "name="last_name">
+    <label for="lastname"></label>
+   
+    <div>
+      <p>Enter your Roll Number</p>
+      <input type="text" placeholder="Enter your Roll Number" name="roll_number">
+      <label for="roll_number">Roll Number</label>
+    </div>
+    <div>
+      <p>Enter your email</p>
+      <input type="email" placeholder="Enter your email" name ="email_id">
+      <label for="email_id">Email</label>
+      <input type="radio" name="Email" id="email">
+      <label for="email">gmail.com</label>
+      <input type="radio" name="Email" id="outlook">
+      <label for="outlook">outlook.com</label>
+    </div>
+    <div>
+      <p>Select your Gender</p>
+      <select name="Gender" id="male" aria-valuemax="female">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+
+      </select>
+    </div>
+    <div>
+      <li>Do you agree to the terms of service</li>
+      <input type="checkbox" name="terms" id="terms">
+      <label for="terms">I agree to the terms of service</label>
+    </div>
+    <button type="submit">Register</button>
+  </form>
+  
+</body>
+</html>

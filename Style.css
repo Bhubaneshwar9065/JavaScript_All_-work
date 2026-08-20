@@ -1,0 +1,22 @@
+h1 {
+  color: rgb(17, 107, 180);
+  font-family: cursive;
+}
+
+p {
+  color: rgb(25, 237, 60);
+  background-color: rgba(0, 0, 0, 0.811);
+
+  padding: 50px;
+  font-size: 20px;
+
+}
+
+button {
+  background-color: rgb(78, 30, 210);
+  color: rgb(171, 200, 5);
+  border: 10px;
+  padding: 20px;
+  border-radius: 15px;
+
+}
